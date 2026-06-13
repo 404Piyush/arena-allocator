@@ -6,7 +6,6 @@ build/
 
 # Editor / OS
 .DS_Store
-.vscode/
 .idea/
 
 # Coverage / profiling
@@ -21,3 +20,9 @@ docs/latex/
 # Local Netlify folder
 .netlify
 .vercel
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
